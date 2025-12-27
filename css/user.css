@@ -1,0 +1,102 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    padding: 0 10px;
+    font-family: 'Arial', sans-serif;
+    background-color: #fff3e0;
+}
+.container {
+    max-width: 500px;
+    width: 100%;
+    background-color: #ffe0b2;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.container .title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #e65100;
+    text-align: center;
+}
+.container .form {
+    width: 100%;
+}
+.container .form .input_field {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+.container .form .input_field label {
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #555555;
+}
+.container .form .input_field .input {
+    border: 1px solid #fb8c00;
+    outline: none;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    transition: border 0.3s ease;
+}
+.container .form .input_field .input:focus {
+    border-color: #ef6c00;
+}
+.container .form .input_field .btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border: none;
+    background: #ef6c00;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.3s ease;
+}
+.container .form .input_field .btn:hover {
+    background: #e65100;
+}
+.container .form .input_field a.btn {
+    margin-top: 10px;
+    background: #fb8c00;
+    color: white;
+}
+.container .form .input_field a.btn:hover {
+    background: #e65100;
+}
+.container .form .input_field p {
+    font-size: 14px;
+    color: #555555;
+    text-align: center;
+    margin-top: 10px;
+}
+.success {
+    color: rgb(0, 141, 0);
+    text-align: center;
+    font-weight: bold;
+    font-size: large;
+}
+.error {
+    color: rgb(191, 0, 0);
+    text-align: center;
+    font-weight: bold;
+    font-size: large;
+}
+p .btn {
+    font-size: 18px;
+    color: grey;
+    margin: 15px 0 20px 0;
+}
+p .btn:hover {
+    color: #3b3b3b;
+}
